@@ -24,43 +24,12 @@ export default function Home() {
             Verson 4
           </Link>
         </li>
+        <li className="py-4">
+          <Link href={"/v5"} className="underline">
+            Verson 5
+          </Link>
+        </li>
       </ol>
     </main>
   );
 }
-
-function WideCollectionCard() {
-  return (
-    <div className="bg-red-500 col-span-2 row-span-4 sm:col-span-3 min-w-fit"></div>
-  );
-}
-
-function ProductCard() {
-  return (
-    <div className="bg-green-500 col-span-1 sm:col-span-2 row-span-4"></div>
-  );
-}
-
-function CategoryCard() {
-  return (
-    <div className="bg-blue-500 col-span-1 sm:col-span-2 row-span-2"></div>
-  );
-}
-
-function TallCollectionCard() {
-  return (
-    <div className="bg-purple-500 col-span-1 sm:col-span-2 row-span-4"></div>
-  );
-}
-
-const CARDS = [
-  WideCollectionCard,
-  WideCollectionCard,
-  ProductCard,
-  CategoryCard,
-  TallCollectionCard,
-  TallCollectionCard,
-  TallCollectionCard,
-  ProductCard,
-  CategoryCard,
-];
