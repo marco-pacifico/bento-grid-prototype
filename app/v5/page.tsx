@@ -28,7 +28,7 @@ function CardShell({
 }) {
   return (
     <div
-      className={`rounded-xl overflow-hidden bg-gray-100 flex flex-col ${className}`}
+      className={`rounded-xl overflow-hidden flex flex-col ${className}`}
     >
       {children}
     </div>
@@ -37,7 +37,7 @@ function CardShell({
 
 function HeroCard() {
   return (
-    <CardShell className="col-span-2 row-span-2 lg:col-span-3 lg:row-span-2">
+    <CardShell className="col-span-2 row-span-2 lg:col-span-3 lg:row-span-2 bg-gray-100">
       <div className="relative h-full">
         <Image
           src={collectionimage}
@@ -61,7 +61,7 @@ function HeroCard() {
 
 function ProductHighlightCard() {
   return (
-    <CardShell className="col-span-1 row-span-2">
+    <CardShell className="col-span-1 row-span-2 bg-white">
       <div className="relative h-40">
         <Image
           src={productimage}
@@ -115,7 +115,7 @@ function CategoryCard() {
 
 function SplitCollectionCard() {
   return (
-    <CardShell className="col-span-2 row-span-1 lg:col-span-2">
+    <CardShell className="col-span-2 row-span-1 lg:col-span-2 bg-white">
       <div className="flex h-full">
         <div className="relative w-1/2">
           <Image
